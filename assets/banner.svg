@@ -1975,6 +1975,6 @@
 <ellipse cx="1015" cy="160" rx="78" ry="40" fill="url(#core)" transform="rotate(-20 1015 160)"/>
 <text x="64" y="138" font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="54" font-weight="600" fill="#f4f7ff" letter-spacing="0.3">Enrique Fernández García</text>
 <text x="66" y="184" font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="23" fill="#a9bbdf">Computer Engineering · ULPGC · Canary Islands, Spain</text>
-<text x="66" y="226" font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#8fd3ff">Machine learning  ·  Accessible, human-centred software</text>
+<text x="66" y="226" font-family="Segoe UI, Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#8fd3ff">AI  ·  Data science &amp; engineering  ·  Human-centred software</text>
 <rect x="66" y="248" width="64" height="3" rx="1.5" fill="#8fd3ff" fill-opacity="0.85"/>
 </svg>

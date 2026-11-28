@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" width="100%" alt="Enrique Fernández García — Computer Engineering, ULPGC. Machine learning and accessible, human-centred software.">
 </p>
 
-I'm a third-year **Computer Engineering** student at the [University of Las Palmas de Gran Canaria](https://www.ulpgc.es/) in the Canary Islands. I like building software that people can actually use: diagrams that blind students can touch and hear, a lab that teaches anyone how to question an AI, and neural networks that sort real galaxies.
+I'm a third-year **Computer Engineering** student at the [University of Las Palmas de Gran Canaria](https://www.ulpgc.es/) in the Canary Islands, focused on **AI** and **data science & engineering**. I like building software that people can actually use: diagrams that blind students can touch and hear, a lab that teaches anyone how to question an AI, and neural networks that sort real galaxies.
 
 - 🏆 **Prize winner**, X Cátedra Telefónica–ULPGC Contest (2026), with **CAJA CLARA**, an accessible lab to learn how to test an AI
 - 🎤 **Finalist**, [ERUA iDeaThon 2026](https://ecos.erua-eui.eu/info/erua-ideathon/ideathon2026/), with **TACTO**: final pitch on 9 December
