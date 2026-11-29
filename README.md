@@ -71,5 +71,4 @@ Python · Streamlit · AWS
 
 ## Elsewhere
 
-- 📚 I run a study-with-me YouTube channel, [@enriquefdzgar](https://www.youtube.com/@enriquefdzgar), and write the Python tools behind it.
 - 🗣️ Spanish (native) · English · German (basic)
