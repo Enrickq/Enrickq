@@ -5,7 +5,7 @@
 I'm a third-year **Computer Engineering** student at the [University of Las Palmas de Gran Canaria](https://www.ulpgc.es/) in the Canary Islands, focused on **AI** and **data science & engineering**. I like building software that people can actually use: diagrams that blind students can touch and hear, a lab that teaches anyone how to question an AI, and neural networks that sort real galaxies.
 
 - 🏆 **Prize recipient** in the **Cultura científica** category at the [Cátedra Telefónica–ULPGC Awards (2026)](https://catedratelefonica.ulpgc.es/resultados-del-x-concurso-catedra-telefonica-de-la-universidad-de-las-palmas-de-gran-canaria/) for **CAJA CLARA**, an accessible lab to learn how to test an AI
-- 🎤 **6th place** at [ERUA iDeaThon 2026](https://erua-eui.eu/2026/10/27/erua-ideathon-2026-call-for-applications/) with **TACTO**, a solo accessibility project
+- 🎤 **6th place** at [ERUA iDeaThon 2026](https://ecos.erua-eui.eu/info/erua-ideathon/ideathon2026/#results) with **TACTO**, a solo accessibility project · 67 eligible proposals, 59 final pitches
 - 🤝 Peer mentor for first-year students and ESN buddy for exchange students since 2025
 
 ## Featured work
